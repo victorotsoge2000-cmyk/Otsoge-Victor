@@ -1,0 +1,6 @@
+{
+  "name": "V.S Couture Signature",
+  "description": "High-quality fashion pieces tailored with perfection. We give our clients confidence, elegance, and comfort.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
